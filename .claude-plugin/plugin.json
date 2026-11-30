@@ -19,5 +19,8 @@
     "website-monitoring",
     "lovable"
   ],
-  "privacyPolicyUrl": "https://vibekingdevelopment.com/en/privacy"
+  "privacyPolicyUrl": "https://vibekingdevelopment.com/en/privacy",
+  "supportUrl": "https://vibekingdevelopment.com/en/contact",
+  "documentationUrl": "https://vibekingdevelopment.com/en/claude-code",
+  "termsOfServiceUrl": "https://vibekingdevelopment.com/en/terms"
 }
