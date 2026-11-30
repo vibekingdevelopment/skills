@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibeking": {
+      "type": "http",
+      "url": "https://vibekingdevelopment.com/mcp"
+    }
+  }
+}
