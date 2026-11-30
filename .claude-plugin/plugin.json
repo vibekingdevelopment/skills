@@ -1,0 +1,23 @@
+{
+  "name": "vibeking",
+  "displayName": "Vibeking",
+  "version": "1.0.0",
+  "description": "Website monitoring for health, SEO and AI visibility. Connects Claude to the Vibeking MCP server and adds a skill to fix findings in your own website code.",
+  "author": {
+    "name": "Vibeking Development",
+    "email": "info@vibekingdevelopment.com",
+    "url": "https://vibekingdevelopment.com"
+  },
+  "homepage": "https://vibekingdevelopment.com/en/claude",
+  "repository": "https://github.com/vibekingdevelopment/skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ai-visibility",
+    "geo",
+    "aeo",
+    "website-monitoring",
+    "lovable"
+  ],
+  "privacyPolicyUrl": "https://vibekingdevelopment.com/en/privacy"
+}
