@@ -1,7 +1,7 @@
 {
   "name": "vibeking",
   "displayName": "Vibeking",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Website monitoring for health, SEO and AI visibility. Connects Claude to the Vibeking MCP server and adds a skill to fix findings in your own website code.",
   "author": {
     "name": "Vibeking Development",
